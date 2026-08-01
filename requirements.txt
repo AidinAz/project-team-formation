@@ -1,0 +1,20 @@
+# GitHub Developer Classifier — Python dependencies
+# Generated for Python 3.12
+# Install with: pip install -r requirements.txt
+# source venv/bin/activate
+# pip install -r requirements.txt
+
+# HTTP requests (GitHub API calls)
+requests==2.32.5
+
+# Data manipulation & ML
+pandas==3.0.1
+numpy==2.4.2
+scikit-learn==1.8.0
+
+# PDF parsing (CV support)
+pypdf==5.9.0
+
+# LLM API client (SAIA / OpenAI-compatible endpoint)
+openai>=1.0.0
+python-dotenv

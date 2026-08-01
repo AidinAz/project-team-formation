@@ -1,0 +1,68 @@
+# Models
+models/
+*.pt
+*.pth
+*.h5
+*.pkl
+*.onnx
+*.bin
+*.safetensors
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache directory
+.cache/
+
+# Feature folders
+output_features/
+output_features_old/
+csvs/
+
+# Specific files
+processed_ground_truth.csv
+training_data.csv
+training_data1.csv
+training_data1_label_report.txt
+training_data_label_report.txt
+training_data_combined_v6.csv
+training_data_combined.csv
+# ── Secrets & environment ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Test result outputs (keep the test *code*, ignore generated results) ──────
+github_to_classifier/tests/*.csv
+github_to_classifier/tests/*.json
+
+# ── Collected CSV data folders (never commit) ─────────────────────────────────
+csvs/
+**/csvs/
+collecting_new_database/csvs/
+
+# ── Node / frontend build ─────────────────────────────────────────────────────
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/node_modules/
+*.tsbuildinfo

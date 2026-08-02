@@ -46,7 +46,7 @@ def assign_multiple_teams(
                 break
         return -best  # negate so highest difficulty = lowest best score
 
-    for proj in sorted(projects, key=_difficulty):
+    for proj in sorted(projects, key=_difficulty, reverse=True):
         name   = proj.get("name", "Unnamed")
         reqs   = proj["requirements"]
         prefs  = proj.get("skill_preferences", {})

@@ -204,7 +204,9 @@ def detect_dependencies(
 
         # Also check .js-stripped variant (e.g. "react.js" → try "react" too)
         if not in_skills and not in_body:
-            base = alias.rstrip(".js").rstrip(".")
+            base = alias.removesuffix(".js")
+            if base == alias:
+                base = alias.removesuffix("js")
             if base != alias:
                 in_skills = _match(base, skills_lower)
                 in_body   = _match(base, text_lower)
